@@ -44,24 +44,47 @@
     fadeEls.forEach((el) => el.classList.add("is-visible"));
   }
 
-  // Contact form — prototype only, no real submission
+  // Services accordion
+  const serviceToggles = document.querySelectorAll(".service-row");
+  serviceToggles.forEach((toggle) => {
+    const panel = document.getElementById(toggle.getAttribute("aria-controls"));
+    toggle.addEventListener("click", () => {
+      const isOpen = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!isOpen));
+      panel.style.maxHeight = isOpen ? "0px" : `${panel.scrollHeight}px`;
+    });
+  });
+  window.addEventListener("resize", () => {
+    serviceToggles.forEach((toggle) => {
+      if (toggle.getAttribute("aria-expanded") === "true") {
+        const panel = document.getElementById(toggle.getAttribute("aria-controls"));
+        panel.style.maxHeight = `${panel.scrollHeight}px`;
+      }
+    });
+  });
+
+  // Contact form — prototype only, no real submission (not present on every page)
   const contactForm = document.getElementById("contact-form");
   const formNote = document.getElementById("form-note");
-  contactForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!contactForm.checkValidity()) {
-      contactForm.reportValidity();
-      return;
-    }
-    formNote.textContent = "Thank you — this is a prototype form, so no message was actually sent.";
-    formNote.classList.add("success");
-    contactForm.reset();
-  });
+  if (contactForm) {
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+      }
+      formNote.textContent = "Thank you — this is a prototype form, so no message was actually sent.";
+      formNote.classList.add("success");
+      contactForm.reset();
+    });
+  }
 
   // Newsletter form — prototype only, no real submission
   const newsletterForm = document.getElementById("newsletter-form");
-  newsletterForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    newsletterForm.reset();
-  });
+  if (newsletterForm) {
+    newsletterForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      newsletterForm.reset();
+    });
+  }
 })();
