@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAF7F2;font-family:'Manrope',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.nav-link{font:500 14px 'Manrope',sans-serif;letter-spacing:.02em;color:#5D4A35;text-decoration:none}
+.eyebrow{font:600 12px 'Manrope',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6B092}
+.btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:16px 34px;border:1px solid #5D4A35;border-radius:12px;font:500 14px 'Manrope',sans-serif;letter-spacing:.03em;color:#5D4A35;text-decoration:none;background:transparent;transition:background .35s ease,color .35s ease}
+.btn-fill{display:inline-flex;align-items:center;justify-content:center;padding:16px 34px;border:1px solid #5D4A35;border-radius:12px;font:500 14px 'Manrope',sans-serif;letter-spacing:.03em;color:#fff;text-decoration:none;background:#5D4A35;transition:opacity .35s ease}
+input,textarea,select{font-family:'Manrope',sans-serif}
+.ph{display:flex;align-items:center;justify-content:center;background-image:repeating-linear-gradient(135deg,#EFE7D8 0px,#EFE7D8 14px,#E2D2B4 14px,#E2D2B4 28px)}
+.ph-label{font:500 11px/1.4 'Manrope',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5D4A35;background:rgba(250,247,242,.9);padding:8px 16px;border-radius:20px;text-align:center}
+</style>
+</helmet>
+
+<div style="width:1440px;margin:0 auto;background:#fff">
+
+<!-- ================= HEADER ================= -->
+<header style="position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:22px 64px;background:rgba(250,247,242,.86);backdrop-filter:blur(10px);border-bottom:1px solid rgba(93,74,53,.1)">
+<div style="font-family:'Newsreader',serif;font-size:22px;letter-spacing:.02em;color:#232323">Elizabeth Elika Kabui</div>
+<nav style="display:flex;align-items:center;gap:36px">
+<a class="nav-link" href="#home">Home</a>
+<a class="nav-link" href="#about">About</a>
+<a class="nav-link" href="#services">Services</a>
+<a class="nav-link" href="#praise">Praise</a>
+<a class="nav-link" href="#gallery">Gallery</a>
+<a class="nav-link" href="#speaking">Speaking Engagements</a>
+<a class="nav-link" href="#contact">Contact</a>
+</nav>
+<a class="btn-outline" href="#contact">Book a Consultation</a>
+</header>
+
+<!-- ================= HERO — split magazine ================= -->
+<section id="home" style="display:grid;grid-template-columns:1fr 0.82fr;background:#FAF7F2" data-screen-label="Home">
+<div style="padding:150px 64px 100px;display:flex;flex-direction:column;justify-content:center">
+<div class="eyebrow" style="margin-bottom:24px">Pediatric Sleep Specialist &amp; Newborn Care Expert</div>
+<h1 style="font-family:'Newsreader',serif;font-weight:400;font-size:88px;line-height:1.04;color:#232323;margin:0 0 30px;letter-spacing:-.01em">Elite Newborn Care for Families Who Want the Very Best</h1>
+<p style="font-size:19px;line-height:1.65;color:#5D4A35;max-width:480px;margin:0 0 44px;font-weight:300">Evidence-based newborn care, pediatric sleep guidance, and postpartum support designed to empower parents through every stage of the fourth trimester.</p>
+<div style="display:flex;gap:18px">
+<a class="btn-fill" href="#contact">Book a Consultation</a>
+<a class="btn-outline" href="#services">Explore Services</a>
+</div>
+</div>
+<div class="ph" style="width:100%;min-height:820px"><div class="ph-label">photo — mother holding newborn,<br>soft light nursery</div></div>
+</section>
+
+<!-- ================= FEATURES — numbered strip ================= -->
+<section style="padding:110px 64px;background:#fff;border-top:1px solid rgba(93,74,53,.1);border-bottom:1px solid rgba(93,74,53,.1);display:grid;grid-template-columns:repeat(4,1fr)">
+<div style="padding-right:36px;border-right:1px solid rgba(93,74,53,.12)">
+<div style="font-family:'Newsreader',serif;font-size:16px;color:#C6B092;margin-bottom:18px">01</div>
+<h4 style="font-family:'Newsreader',serif;font-weight:400;font-size:24px;color:#232323;margin:0 0 12px">Elite Newborn Care</h4>
+<p style="font-size:16px;line-height:1.65;color:#5D4A35;margin:0;font-weight:300">Luxury in-home overnight and 24-hour newborn support.</p>
+</div>
+<div style="padding:0 36px;border-right:1px solid rgba(93,74,53,.12)">
+<div style="font-family:'Newsreader',serif;font-size:16px;color:#C6B092;margin-bottom:18px">02</div>
+<h4 style="font-family:'Newsreader',serif;font-weight:400;font-size:24px;color:#232323;margin:0 0 12px">Evidence-Based Education</h4>
+<p style="font-size:16px;line-height:1.65;color:#5D4A35;margin:0;font-weight:300">Practical guidance backed by infant development research.</p>
+</div>
+<div style="padding:0 36px;border-right:1px solid rgba(93,74,53,.12)">
+<div style="font-family:'Newsreader',serif;font-size:16px;color:#C6B092;margin-bottom:18px">03</div>
+<h4 style="font-family:'Newsreader',serif;font-weight:400;font-size:24px;color:#232323;margin:0 0 12px">Gentle Sleep Foundations</h4>
+<p style="font-size:16px;line-height:1.65;color:#5D4A35;margin:0;font-weight:300">No-cry, holistic sleep conditioning personalized for every child.</p>
+</div>
+<div style="padding-left:36px">
+<div style="font-family:'Newsreader',serif;font-size:16px;color:#C6B092;margin-bottom:18px">04</div>
+<h4 style="font-family:'Newsreader',serif;font-weight:400;font-size:24px;color:#232323;margin:0 0 12px">Family-Centered Care</h4>
+<p style="font-size:16px;line-height:1.65;color:#5D4A35;margin:0;font-weight:300">Supporting mothers, fathers, babies, and the entire family.</p>
+</div>
+</section>
+
+<!-- ================= ABOUT — overlapping asymmetry ================= -->
+<section id="about" style="padding:160px 64px 150px;background:#FAF7F2;display:grid;grid-template-columns:1fr 0.9fr;gap:70px;align-items:start" data-screen-label="About">
+<div style="padding-top:60px">
+<div class="eyebrow" style="margin-bottom:20px">Meet Elizabeth</div>
+<h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:60px;line-height:1.08;color:#232323;margin:0 0 32px">Meet Elizabeth Elika Kabui</h2>
+<p style="font-family:'Newsreader',serif;font-style:italic;font-size:24px;line-height:1.5;color:#5D4A35;margin:0 0 36px;max-width:480px">"Every child's sleep story is different — my work begins with truly understanding theirs."</p>
+<p style="font-size:18px;line-height:1.75;color:#5D4A35;margin:0 0 36px;font-weight:300;max-width:480px">A Pediatric Sleep Specialist and Newborn Care Expert rooted in early childhood development, infant mental health, and attachment theory — trusted by high-profile families across the globe.</p>
+<ul style="list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:1fr 1fr;gap:16px 28px">
+<li style="font-size:15px;color:#232323;padding-left:20px;border-left:2px solid #C6B092">Fourth Trimester Specialist</li>
+<li style="font-size:15px;color:#232323;padding-left:20px;border-left:2px solid #C6B092">Infant Mental Health</li>
+<li style="font-size:15px;color:#232323;padding-left:20px;border-left:2px solid #C6B092">Attachment Theory</li>
+<li style="font-size:15px;color:#232323;padding-left:20px;border-left:2px solid #C6B092">International Travel Care</li>
+<li style="font-size:15px;color:#232323;padding-left:20px;border-left:2px solid #C6B092">Father Involvement Advocacy</li>
+<li style="font-size:15px;color:#232323;padding-left:20px;border-left:2px solid #C6B092">Parent Education Philosophy</li>
+</ul>
+<a class="btn-outline" href="#about">Learn More About Elizabeth</a>
+</div>
+<div class="ph" style="width:100%;height:700px"><div class="ph-label">portrait — Elizabeth Elika Kabui</div></div>
+</section>
+
+<!-- ================= SERVICES — minimal list cards ================= -->
+<section id="services" style="padding:150px 64px;background:#fff" data-screen-label="Services">
+<div style="display:grid;grid-template-columns:0.7fr 1.3fr;gap:60px;margin-bottom:90px;align-items:end">
+<div class="eyebrow">Services</div>
+<h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:60px;line-height:1.08;color:#232323;margin:0">Personalized Support for Every Family</h2>
+</div>
+<div style="display:flex;flex-direction:column">
+<div style="display:grid;grid-template-columns:0.5fr 0.7fr 1.5fr auto;gap:40px;align-items:center;padding:44px 0;border-top:1px solid rgba(93,74,53,.15)">
+<div class="ph" style="width:100%;height:130px;border-radius:10px"><div class="ph-label">overnight care</div></div>
+<h3 style="font-family:'Newsreader',serif;font-weight:400;font-size:30px;color:#232323;margin:0">Overnight Newborn Care</h3>
+<p style="font-size:16px;line-height:1.7;color:#5D4A35;margin:0;font-weight:300">Luxury overnight care designed to provide restorative sleep while ensuring your newborn receives expert care and nurturing.</p>
+<a class="btn-outline" href="#contact">Book Now</a>
+</div>
+<div style="display:grid;grid-template-columns:0.5fr 0.7fr 1.5fr auto;gap:40px;align-items:center;padding:44px 0;border-top:1px solid rgba(93,74,53,.15)">
+<div class="ph" style="width:100%;height:130px;border-radius:10px"><div class="ph-label">private coaching</div></div>
+<h3 style="font-family:'Newsreader',serif;font-weight:400;font-size:30px;color:#232323;margin:0">Private Coaching &amp; Consultations</h3>
+<p style="font-size:16px;line-height:1.7;color:#5D4A35;margin:0;font-weight:300">One-on-one virtual or in-person coaching for newborn care, sleep, feeding, routines, and postpartum transition.</p>
+<a class="btn-outline" href="#contact">Book Now</a>
+</div>
+<div style="display:grid;grid-template-columns:0.5fr 0.7fr 1.5fr auto;gap:40px;align-items:center;padding:44px 0;border-top:1px solid rgba(93,74,53,.15);border-bottom:1px solid rgba(93,74,53,.15)">
+<div class="ph" style="width:100%;height:130px;border-radius:10px"><div class="ph-label">newborn care class</div></div>
+<h3 style="font-family:'Newsreader',serif;font-weight:400;font-size:30px;color:#232323;margin:0">Newborn Care Classes</h3>
+<p style="font-size:16px;line-height:1.7;color:#5D4A35;margin:0;font-weight:300">Comprehensive prenatal education: practical newborn care, infant sleep education, CPR resources, and postpartum planning.</p>
+<a class="btn-outline" href="#contact">Reserve Your Spot</a>
+</div>
+</div>
+</section>
+
+<!-- ================= SPEAKING ================= -->
+<section id="speaking" style="padding:150px 64px;background:#C6B092;display:grid;grid-template-columns:0.9fr 1.1fr;gap:90px" data-screen-label="Speaking Engagements">
+<div>
+<div class="eyebrow" style="color:#5D4A35;margin-bottom:20px">Speaking Engagements</div>
+<h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:58px;line-height:1.1;color:#232323;margin:0 0 30px">Speaking That Empowers Families</h2>
+<p style="font-size:18px;line-height:1.75;color:#5D4A35;margin:0 0 36px;font-weight:300;max-width:480px">Elizabeth is a sought-after speaker for parenting groups, hospitals, healthcare professionals, conferences, corporate wellness programs, and community organizations.</p>
+<a class="btn-outline" href="#contact" style="border-color:#5D4A35;color:#5D4A35">Book Elizabeth to Speak</a>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;align-content:center">
+<div style="font-family:'Newsreader',serif;font-size:20px;padding:18px 0;border-bottom:1px solid rgba(35,35,35,.2);color:#232323">Infant Sleep Science</div>
+<div style="font-family:'Newsreader',serif;font-size:20px;padding:18px 0;border-bottom:1px solid rgba(35,35,35,.2);color:#232323">The Fourth Trimester</div>
+<div style="font-family:'Newsreader',serif;font-size:20px;padding:18px 0;border-bottom:1px solid rgba(35,35,35,.2);color:#232323">Infant Mental Health</div>
+<div style="font-family:'Newsreader',serif;font-size:20px;padding:18px 0;border-bottom:1px solid rgba(35,35,35,.2);color:#232323">Secure Attachment</div>
+<div style="font-family:'Newsreader',serif;font-size:20px;padding:18px 0;border-bottom:1px solid rgba(35,35,35,.2);color:#232323">Early Brain Development</div>
+<div style="font-family:'Newsreader',serif;font-size:20px;padding:18px 0;border-bottom:1px solid rgba(35,35,35,.2);color:#232323">Bio-Individualized Care</div>
+<div style="font-family:'Newsreader',serif;font-size:20px;padding:18px 0;border-bottom:1px solid rgba(35,35,35,.2);color:#232323">Postpartum Advocacy</div>
+<div style="font-family:'Newsreader',serif;font-size:20px;padding:18px 0;border-bottom:1px solid rgba(35,35,35,.2);color:#232323">Supporting Fathers</div>
+<div style="font-family:'Newsreader',serif;font-size:20px;padding:18px 0;border-bottom:1px solid rgba(35,35,35,.2);color:#232323">Nursery Management</div>
+</div>
+</section>
+
+<!-- ================= PRAISE ================= -->
+<section id="praise" style="padding:150px 64px;background:#fff" data-screen-label="Praise">
+<div style="display:grid;grid-template-columns:0.7fr 1.3fr;gap:60px;margin-bottom:80px;align-items:end">
+<div class="eyebrow">Praise</div>
+<h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:60px;line-height:1.08;color:#232323;margin:0">Kind Words from Families</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(93,74,53,.15)">
+<div style="padding:40px;border-right:1px solid rgba(93,74,53,.15)">
+<div style="color:#C6B092;font-size:18px;letter-spacing:2px;margin-bottom:20px">★★★★★</div>
+<p style="font-family:'Newsreader',serif;font-style:italic;font-size:19px;line-height:1.65;color:#232323;margin:0 0 24px">"Elizabeth transformed our nights. Her calm expertise gave our family the restorative sleep we didn't know was possible."</p>
+<div style="font-size:14px;color:#5D4A35;font-weight:600">Camille R.</div>
+</div>
+<div style="padding:40px;border-right:1px solid rgba(93,74,53,.15)">
+<div style="color:#C6B092;font-size:18px;letter-spacing:2px;margin-bottom:20px">★★★★★</div>
+<p style="font-family:'Newsreader',serif;font-style:italic;font-size:19px;line-height:1.65;color:#232323;margin:0 0 24px">"Her bio-individualized approach made all the difference. We felt held, informed, and deeply cared for."</p>
+<div style="font-size:14px;color:#5D4A35;font-weight:600">The Whitfield Family</div>
+</div>
+<div style="padding:40px">
+<div style="color:#C6B092;font-size:18px;letter-spacing:2px;margin-bottom:20px">★★★★★</div>
+<p style="font-family:'Newsreader',serif;font-style:italic;font-size:19px;line-height:1.65;color:#232323;margin:0 0 24px">"From feeding to sleep to my own recovery — Elizabeth's guidance was the most valuable investment of our fourth trimester."</p>
+<div style="font-size:14px;color:#5D4A35;font-weight:600">Naledi M.</div>
+</div>
+</div>
+</section>
+
+<!-- ================= GALLERY — staggered ================= -->
+<section id="gallery" style="padding:150px 64px;background:#FAF7F2" data-screen-label="Gallery">
+<div style="display:grid;grid-template-columns:0.7fr 1.3fr;gap:60px;margin-bottom:70px;align-items:end">
+<div class="eyebrow">Gallery</div>
+<h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:60px;line-height:1.08;color:#232323;margin:0">Moments of Care</h2>
+</div>
+<div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:180px 180px 180px;gap:20px">
+<div class="ph" style="width:100%;height:100%;grid-row:span 2"><div class="ph-label">newborn care session</div></div>
+<div class="ph" style="width:100%;height:100%"><div class="ph-label">nursery environment</div></div>
+<div class="ph" style="width:100%;height:100%;grid-row:span 2"><div class="ph-label">family moment</div></div>
+<div class="ph" style="width:100%;height:100%"><div class="ph-label">parent education</div></div>
+<div class="ph" style="width:100%;height:100%;grid-column:span 2"><div class="ph-label">speaking engagement</div></div>
+</div>
+<div style="text-align:center;margin-top:56px"><a class="btn-outline" href="#gallery">View Gallery</a></div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" style="padding:150px 64px;background:#fff;display:grid;grid-template-columns:0.8fr 1.2fr;gap:100px" data-screen-label="Contact">
+<div>
+<div class="eyebrow" style="margin-bottom:20px">Contact</div>
+<h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:58px;line-height:1.1;color:#232323;margin:0 0 28px">Let's Connect</h2>
+<p style="font-size:18px;line-height:1.75;color:#5D4A35;margin:0 0 40px;font-weight:300;max-width:420px">We welcome the opportunity to support your family. Share a few details below and Elizabeth's team will be in touch within one business day.</p>
+<div style="font-size:15px;color:#232323;margin-bottom:10px">hello@elizabethkabui.com</div>
+<div style="font-size:15px;color:#232323">+1 (310) 555-0148 &nbsp;·&nbsp; Los Angeles, CA</div>
+</div>
+<form style="display:grid;grid-template-columns:1fr 1fr;gap:22px">
+<div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:13px;color:#5D4A35">First Name</label><input type="text" style="border:none;border-bottom:1px solid rgba(93,74,53,.3);padding:12px 2px;font-size:16px;background:transparent;outline:none"></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:13px;color:#5D4A35">Last Name</label><input type="text" style="border:none;border-bottom:1px solid rgba(93,74,53,.3);padding:12px 2px;font-size:16px;background:transparent;outline:none"></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:13px;color:#5D4A35">Email</label><input type="email" style="border:none;border-bottom:1px solid rgba(93,74,53,.3);padding:12px 2px;font-size:16px;background:transparent;outline:none"></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:13px;color:#5D4A35">Phone Number</label><input type="tel" style="border:none;border-bottom:1px solid rgba(93,74,53,.3);padding:12px 2px;font-size:16px;background:transparent;outline:none"></div>
+<div style="display:flex;flex-direction:column;gap:8px;grid-column:span 2"><label style="font-size:13px;color:#5D4A35">Preferred Contact Method</label><div style="display:flex;gap:24px;padding-top:6px"><label style="font-size:15px;color:#232323;display:flex;gap:8px;align-items:center"><input type="radio" name="contact-method">Email</label><label style="font-size:15px;color:#232323;display:flex;gap:8px;align-items:center"><input type="radio" name="contact-method">Phone Call</label><label style="font-size:15px;color:#232323;display:flex;gap:8px;align-items:center"><input type="radio" name="contact-method">Text Message</label></div></div>
+<div style="display:flex;flex-direction:column;gap:8px;grid-column:span 2"><label style="font-size:13px;color:#5D4A35">Services Interested In</label><div style="display:flex;gap:24px;padding-top:6px;flex-wrap:wrap"><label style="font-size:15px;color:#232323;display:flex;gap:8px;align-items:center"><input type="checkbox">In-home Care</label><label style="font-size:15px;color:#232323;display:flex;gap:8px;align-items:center"><input type="checkbox">Private Consulting</label><label style="font-size:15px;color:#232323;display:flex;gap:8px;align-items:center"><input type="checkbox">Group Classes</label><label style="font-size:15px;color:#232323;display:flex;gap:8px;align-items:center"><input type="checkbox">Speaking Engagement</label></div></div>
+<div style="display:flex;flex-direction:column;gap:8px;grid-column:span 2"><label style="font-size:13px;color:#5D4A35">Message</label><textarea rows="4" style="border:none;border-bottom:1px solid rgba(93,74,53,.3);padding:12px 2px;font-size:16px;background:transparent;outline:none;resize:none;font-family:inherit"></textarea></div>
+<div style="grid-column:span 2;margin-top:8px"><a class="btn-fill" href="#contact">Send Inquiry</a></div>
+</form>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer style="background:#232323;color:#fff;padding:90px 64px 44px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:60px">
+<div>
+<div style="font-family:'Newsreader',serif;font-size:24px;margin-bottom:18px">Elizabeth Elika Kabui</div>
+<p style="font-size:15px;line-height:1.7;color:rgba(255,255,255,.55);max-width:280px;font-weight:300">Elite newborn care, pediatric sleep guidance, and postpartum support for families around the world.</p>
+</div>
+<div>
+<div style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#C6B092;margin-bottom:20px">Quick Links</div>
+<div style="display:flex;flex-direction:column;gap:12px;font-size:15px;color:rgba(255,255,255,.75)"><a href="#home" style="color:inherit;text-decoration:none">Home</a><a href="#about" style="color:inherit;text-decoration:none">About</a><a href="#services" style="color:inherit;text-decoration:none">Services</a><a href="#gallery" style="color:inherit;text-decoration:none">Gallery</a></div>
+</div>
+<div>
+<div style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#C6B092;margin-bottom:20px">Contact</div>
+<div style="display:flex;flex-direction:column;gap:12px;font-size:15px;color:rgba(255,255,255,.75)"><div>hello@elizabethkabui.com</div><div>+1 (310) 555-0148</div><div>Los Angeles, CA</div></div>
+</div>
+<div>
+<div style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#C6B092;margin-bottom:20px">Newsletter</div>
+<div style="display:flex;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:10px;margin-bottom:20px"><input type="email" placeholder="Your email" style="background:transparent;border:none;outline:none;color:#fff;font-size:14px;width:100%"></div>
+<div style="display:flex;gap:16px;font-size:13px;color:rgba(255,255,255,.6)"><span>Instagram</span><span>Facebook</span><span>LinkedIn</span></div>
+</div>
+<div style="grid-column:span 4;border-top:1px solid rgba(255,255,255,.12);margin-top:50px;padding-top:28px;font-size:13px;color:rgba(255,255,255,.4)">© 2026 Elizabeth Elika Kabui. All rights reserved.</div>
+</footer>
+
+</div>
+
+</x-dc>
+</body>
+</html>
